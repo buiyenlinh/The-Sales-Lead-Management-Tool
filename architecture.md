@@ -76,6 +76,10 @@ topology, Nginx serves the built SPA on host port `5174`, forwards `/api` to the
 service on the shared `backend_default` network, and the backend exposes port `8080`.
 SQL Server is the only durable data store in the deployed architecture.
 
+The OpenAPI document is available at `http://localhost:5137/openapi/v1.json` when running
+the backend with the HTTP launch profile, and at
+`http://localhost:8080/openapi/v1.json` when running with Docker Compose.
+
 ## 3. Component responsibilities
 
 | Component                           | Responsibility                                                                                                                                                                                                                                                                                                                                                                                                                                           |
